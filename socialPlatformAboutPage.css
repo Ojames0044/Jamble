@@ -172,6 +172,13 @@ main {
     flex-direction: column;
     align-items: center;
   }
+  .footer, .header {
+    width: 100%;
+  }
+  .compose {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;}
 }
 
 
@@ -217,9 +224,8 @@ main {
   width: 2.5em;
   height: 2.5em;
   border-color: rgb(1, 78, 18)ck;
-  border-style:groove;
   border-radius: 50%;
-  position: absolute;
+  
   cursor:pointer;
 }
 
@@ -230,6 +236,15 @@ main {
 
 
 .compose {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: rgb(228, 223, 223);
+  padding: 10px 15px;
+  border-radius: 10px;
+  margin: 20px 10px;
+  border: none;
+  /*
   padding: 12px;
   border-radius: 15px;
   border-style: none;
@@ -238,7 +253,7 @@ main {
   margin: 10px;
   background-color: rgb(230, 230, 230);
   position: relative;
-  cursor: all-scroll;
+  cursor: all-scroll; */
 }
   
 .new-post {
@@ -248,28 +263,39 @@ main {
   margin: 20px;
 }
 .tweet {
+  flex: 1;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  background: #d7d4ff;
+  outline: none;
+  width: 25em;
+  background-color: rgb(203, 203, 238);
+  /*
   border-radius: 25px;
   height: 2.2em;
-  width: 20em;
+  width: 25em;
   border-style: unset;
   padding: 15px;
   background-color: rgb(203, 203, 238);
   margin-left: 43px;
-  margin-top: 8px;
+  margin-top: 8px; */
   cursor: text;
  
 }
 
 .submit {
-  border-radius: 8px;
+  border-radius: 15px;
   border-color: transparent;
-  position: absolut;
+  
   background-color: rgb(1, 78, 18);
   color: white;
   font-weight: 600;
   margin-left: 7px;
   margin-top: 8px;
   cursor: pointer;
+  padding: 8px 16px;
+  
 }
 
 /*social platform Signup and Login css*/
@@ -358,6 +384,11 @@ main {
   text-decoration: none;
 }
 
+.form-group-terms a {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
 .form-group-terms input[type="checkbox"] {
   width: 15px;
   height: 15px;
@@ -397,5 +428,16 @@ main {
   font-weight: 700;
 }
 
+.forgotten-password {
+  text-align: center;
+}
+.forgotten-password a {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-size: 0.8rem;
+  text-align: centers;
+}
 
-
+col {
+  color: green
+} 

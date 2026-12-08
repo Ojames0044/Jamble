@@ -25,7 +25,7 @@
     </header>
     <main>
       
-      <form>
+      <form onsubmit="return validatePassword()">
         <fieldset class="signup-form">
           
         <p class="form-title">Welcome to <Span class="jamble">Jamble&reg;</Span></p>
@@ -53,7 +53,7 @@
 
         <div class="form-group">
           <label for="password" class="form-label">Confirm Password</label>
-          <input type="password" id="password" placeholder="Re-enter password" class="form-input" required>
+          <input type="password" id="confirmPassword" placeholder="Re-enter password" class="form-input" required>
         </div>
         <div class="form-group-terms">
           <input type="checkbox" id="terms" class="form-checkbox" required>

@@ -7,6 +7,23 @@ document.getElementsByClassName("compose").addEventListener("submit", function(e
 }
 )
 
+//Funtion to confirm password
+function validatePassword() {
+  const password = document.getElementById('password').value;
+  const confirmPassword = document.getElementById('confirmPassword').value;
+  if (password !== confirmPassword) {
+    alert("Password do not match");
+    return false; //stops form submission 
+  }
+  alert("Account created successfully");
+
+  //Redirect to the dashboard
+
+  window.location.href = "social platform.html";
+  return false; // Allows form submission
+}
+ 
+
 // Function to toggle the dropdown menu
 
 function myFunction() {
@@ -25,3 +42,9 @@ function myFunction() {
     }
   }
 }
+
+
+//for forgotten password color changes
+
+document.querySelector("p a").computedStyleMap.color = "red";
+
